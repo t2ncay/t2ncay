@@ -1,36 +1,40 @@
 # Tuncay Gafarli
 
-**Compiler & GPU Engineer | Systems Architecture**
-CENG Undergrad @ Türkiye-Azerbaijan University / METU.
+**Computer Engineering Undergraduate | Compilers, GPU Computing & Systems Architecture**
+Türkiye-Azerbaijan University / Middle East Technical University (METU)
 
-I build low-level infrastructure that bridges high-level numerical math with bare-metal hardware. My focus is on deterministic execution, memory safety, and making ML frameworks run efficiently on resource-constrained devices.
+My work sits at the intersection of programming language design, deterministic GPU computation, and low-level systems engineering. I focus on building predictable, memory-safe infrastructure that bridges high-level numerical computing with resource-constrained and bare-metal hardware.
 
-### ⚙️ Current Focus: Vyne
+### Research & Engineering Interests
 
-I am the creator of **Vyne**, a systems programming language with region-based memory management and a multi-target compiler backend (x86, CUDA PTX, AVR, ESP32).
+- **Programming Languages & Compilers:** Designing static, region-based memory models and multi-target intermediate representations capable of compiling high-level code across heterogeneous backends (x86, CUDA PTX, Vulkan, AVR, ESP32).
+- **Deterministic Computing:** Exploring reproducible execution in parallel and heterogeneous workloads, including GPU compute kernels, automatic differentiation, and numerical DSP pipelines.
+- **Embedded & Edge Systems:** Investigating lightweight runtimes, explicit allocation strategies, and low-overhead architectures for microcontrollers and constrained devices.
+- **Binary Formats & Audio/Visual DSP:** Building aligned, zero-copy container formats and real-time mathematical signal/image processing pipelines.
 
-- **Deterministic GPU Training:** Wrote custom "gather" PTX kernels to bypass the `atomicAdd` race conditions that plague default PyTorch CUDA execution. Bit-exact reproducibility verified down to the CSV.
-- **Memory Efficiency:** Reduced peak VRAM for ESPCN training from 11.2 MB to **0.65 MB** (94% reduction) using explicit `@device` region preallocation.
-- **Bare-Metal Deployment:** Wrote a 42-line Vyne script to turn an ESP32 into a live Wi-Fi radar with a 3.5" SPI display, handling networking, UI, and memory all in one file.
+### Featured Projects
 
-### 🛠️ Tech Stack
+- **[vyne](https://github.com/t2ncay/vyne)** — A high-level systems programming language featuring region-based memory management and a C-transpiling / multi-target compiler backend targeting both GPUs and microcontrollers.
+- **[rigor](https://github.com/t2ncay/rigor)** — A lightweight, zero-bloat Vulkan compute library designed for workloads requiring bit-exact reproducibility.
+- **[unar](https://github.com/t2ncay/unar)** — *Unified Neural Audio Representation*: a deterministic, 16-byte aligned binary audio container for bit-exact lossless storage and neural/DSP pipelines.
+- **[vnet](https://github.com/t2ncay/vnet)** — A terminal-based network and systems simulation environment built in Vyne.
+- **[kharkiv](https://github.com/t2ncay/kharkiv)** — A minimalist drone FPV simulation written in Vyne.
+- **[pychedelic](https://github.com/t2ncay/pychedelic)** — A real-time computer vision and video processing engine driven by mathematical transformations.
 
-| Layer         | Tools & Technologies                                        |
-| :------------ | :---------------------------------------------------------- |
-| **Languages** | C++, C, CUDA/PTX, Rust, Python, Vyne                        |
-| **Compilers** | GCC, Clang, LLVM IR (learning), Vyne IR                     |
-| **Hardware**  | ESP32, Arduino Uno R3, NVIDIA RTX 5060                      |
-| **Systems**   | Explicit memory management, Arena allocators, Autodiff, DSP |
+### Tech Stack
 
-### 📂 Key Repositories
+| Layer | Tools & Technologies |
+| :--- | :--- |
+| **Languages** | C++, C, CUDA/PTX, Rust, Python, Vyne |
+| **Compilers & Graphics** | GCC, Clang, LLVM IR, Vyne IR, Vulkan |
+| **Hardware** | ESP32, Arduino Uno R3, FPGA, NVIDIA RTX 5060 |
+| **Systems & Theory** | Region/arena allocators, deterministic execution, autodiff, DSP |
 
-- **[vyne](https://github.com/t2ncay/vyne)** — The compiler, runtime, and ML ecosystem.
-- _More hardware and embedded AI projects coming soon._
+### Contact
 
-### 📫 Contact
+Open to discussions on programming languages, compilers, ML systems, and research collaborations.
 
-If you are working on ML systems, compilers, or edge AI, I am always open to discussing architecture and research collaborations.
-
-- **Personal Blog:** [https://t2ncay.github.io](https://t2ncay.github.io)
+- **Website:** [t2ncay.github.io](https://t2ncay.github.io)
+- **ORCID:** [0009-0006-6755-4528](https://orcid.org/0009-0006-6755-4528)
 - **LinkedIn:** [linkedin.com/in/tuncay-gafarli-345916226](https://www.linkedin.com/in/tuncay-gafarli-345916226/)
-- **Email:** [qtuncay70@gmail.com]
+- **Email:** [qtuncay70@gmail.com](mailto:qtuncay70@gmail.com)
