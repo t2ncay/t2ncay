@@ -1,7 +1,7 @@
 # Tuncay Gafarli
 
 **Computer Engineering Undergraduate | Compilers, GPU Computing & Systems Architecture**
-Türkiye-Azerbaijan University / Middle East Technical University (METU)
+<br><br>Türkiye-Azerbaijan University / Middle East Technical University (METU)
 
 My work sits at the intersection of programming language design, deterministic GPU computation, and low-level systems engineering. I focus on building predictable, memory-safe infrastructure that bridges high-level numerical computing with resource-constrained and bare-metal hardware.
 
