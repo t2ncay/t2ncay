@@ -1,4 +1,4 @@
-# Tunjay Gafarli
+# Tuncay Gafarli
 
 **Compiler & GPU Engineer | Systems Architecture**
 CENG Undergrad @ Türkiye-Azerbaijan University / METU.
