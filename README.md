@@ -34,7 +34,7 @@ My work sits at the intersection of programming language design, deterministic G
 
 Open to discussions on programming languages, compilers, ML systems, and research collaborations.
 
-- **Website:** [t2ncay.github.io](https://t2ncay.github.io)
+- **Website:** [gafarli.org](https://gafarli.org)
 - **ORCID:** [0009-0006-6755-4528](https://orcid.org/0009-0006-6755-4528)
 - **LinkedIn:** [linkedin.com/in/tuncay-gafarli-345916226](https://www.linkedin.com/in/tuncay-gafarli-345916226/)
 - **Email:** [qtuncay70@gmail.com](mailto:qtuncay70@gmail.com)
